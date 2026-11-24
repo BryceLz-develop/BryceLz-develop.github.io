@@ -214,8 +214,10 @@ class Ctx:
 
 def nav_items(lang: str) -> list[tuple[str, str]]:
     """Los apartados del banner. De momento: Inicio y AllTheGames."""
-    return [(lp(lang, ''), T(lang, 'home')), (lp(lang, 'apps/allthegames/'), 'AllTheGames'),
-            (lp(lang, PARTY), 'AllThePartyGames')] + [(lp(lang, f"apps/{a['id']}/"), a['name']) for a in PLANNED]
+    items = [(lp(lang, ''), T(lang, 'home')), (lp(lang, 'apps/allthegames/'), 'AllTheGames')]
+    if PARTY_VISIBLE:
+        items.append((lp(lang, PARTY), 'AllThePartyGames'))
+    return items + [(lp(lang, f"apps/{a['id']}/"), a['name']) for a in PLANNED]
 
 
 def wordmark(c: Ctx, lang: str) -> str:
@@ -971,9 +973,18 @@ PARTY_ICON = 'static/apps/allthepartygames/favicon.png'
 PARTY_ACCENT = '#B8233F'
 
 
+def _party_hidden() -> bool:
+    """`"hidden": true` en content/apps/allthepartygames/app.json la quita de toda la web (decisión de Brais, 24/11)."""
+    f = CONTENT / 'apps' / 'allthepartygames' / 'app.json'
+    return not f.exists() or bool(json.loads(f.read_text('utf-8')).get('hidden'))
+
+
+PARTY_VISIBLE = not _party_hidden()
+
+
 def load_party() -> dict:
     base = CONTENT / 'apps' / 'allthepartygames'
-    if not (base / 'app.json').exists():
+    if not PARTY_VISIBLE:
         return {}
     d = {
         'app': json.loads((base / 'app.json').read_text('utf-8')),

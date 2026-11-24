@@ -3,6 +3,7 @@
   "name": "AllThePartyGames",
   "package": "com.allthepartygames.app",
   "version": "0.1.0",
+  "hidden": true,
   "storePublished": false,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.allthepartygames.app",
   "privacyVersion": "2026-10-27",
