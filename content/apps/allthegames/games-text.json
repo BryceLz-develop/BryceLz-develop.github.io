@@ -50,6 +50,11 @@
    "short": "Sale el 5: Cinquillo (España) o Cinque (Italia).",
    "long": "Sale quien tenga el 5 de oros. Encaja cartas del mismo palo, una al lado de la otra, hasta quedarte sin ninguna."
   },
+  "mus": {
+   "name": "Mus",
+   "short": "Por parejas con señas: grande, chica, pares y juego.",
+   "long": "El mus de toda la vida: tú y tu compañero contra dos rivales. Pide mus para cambiar cartas, envida en cada lance y fíjate en las señas de tu compañero. Gana la pareja que llega antes a 40 piedras."
+  },
   "escoba": {
    "name": "Escoba",
    "short": "Pesca a 15: Escoba (España) o Scopa (Italia).",
@@ -195,6 +200,21 @@
    "short": "Mete la bola en el hoyo con los menos golpes posibles.",
    "long": "Apunta con el dedo y desliza la fuerza para tirar la bola. Métela en el hoyo con los menos golpes que puedas, hoyo tras hoyo."
   },
+  "canastas": {
+   "name": "Canastas",
+   "short": "Encesta tiro a tiro esquivando los obstáculos.",
+   "long": "Arrastra hacia atrás y suelta para lanzar el balón. Cada tiro sale de un sitio distinto y trae sus obstáculos: cajas, vigas, topes, la mano de un defensa, viento y aros que se mueven. Encadena canastas para multiplicar los puntos."
+  },
+  "penaltis": {
+   "name": "Penaltis",
+   "short": "Chuta a puerta y supera al portero, la barrera y los obstáculos.",
+   "long": "Arrastra hacia atrás y suelta para chutar: cuanto más largo el gesto, más alto va. Cada tiro trae lo suyo: penaltis, faltas con barrera, tablas en la portería y dianas que dan puntos extra. Encadena goles para multiplicar los puntos."
+  },
+  "pinball": {
+   "name": "Pinball",
+   "short": "Mueve las palas y saca todos los puntos que puedas con tres bolas.",
+   "long": "Lanza la bola, mueve las palas y no la dejes caer. Las setas la rebotan, las dianas se tumban y las luces de arriba suben el multiplicador. Tienes tres bolas para hacer tu récord."
+  },
   "caminos": {
    "name": "Caminos",
    "short": "Une los colores y cubre todo el tablero.",
@@ -274,6 +294,101 @@
    "name": "KenKen",
    "short": "Rellena el tablero: en cada jaula la cuenta tiene que cuadrar y no se pueden repetir números.",
    "long": "Rellenas el tablero con números que no se pueden repetir en la misma fila ni en la misma columna. Las líneas gruesas marcan jaulas: en cada una, los números tienen que sumar, restar, multiplicar o dividir hasta el objetivo de la esquina."
+  },
+  "tiro-con-arco": {
+   "name": "Tiro con arco",
+   "short": "Dispara flechas al centro de la diana, con el viento en contra.",
+   "long": "Tira hacia abajo para tensar el arco, apunta y suelta. Al principio el pulso aguanta, pero el brazo se cansa, y el viento empuja la flecha: apunta contra él. Cinco tandas de tres flechas, a 18, 30 o 50 metros. Con obstáculos, cada tanda trae cosas que esquivar."
+  },
+  "dardos": {
+   "name": "Dardos",
+   "short": "Lanza dardos a la diana: suma puntos o juega al 501, al Cricket y más.",
+   "long": "Desliza hacia arriba para lanzar: el dardo va hacia donde apunta el gesto, y cuanto más rápido, más alto. Juega a Puntos, 501, 301, Cricket, Alrededor del reloj o Shanghái, solo o con amigos."
+  },
+  "bolos": {
+   "name": "Bolos",
+   "short": "Lanza la bola y derriba todos los bolos.",
+   "long": "Desliza el dedo para lanzar la bola por la pista: tu gesto decide la dirección, la fuerza y el efecto. Son diez rondas, y los plenos y los semiplenos suman puntos de más. Con obstáculos, cada ronda trae cosas que esquivar."
+  },
+  "molino": {
+   "name": "Molino",
+   "short": "Pon tres fichas en raya y quítale fichas al rival.",
+   "long": "Coloca tus nueve fichas por turnos y luego muévelas por las líneas. Cada vez que pones tres en raya haces molino y quitas una ficha al rival. Gana quien lo deja con dos fichas o sin poder mover."
+  },
+  "puntos-y-cajas": {
+   "name": "Puntos y cajas",
+   "short": "Une puntos y cierra más cajas que tu rival.",
+   "long": "Por turnos, cada uno dibuja una raya entre dos puntos vecinos. Quien cierra el cuarto lado de una caja se la queda y vuelve a dibujar. Gana quien cierra más cajas."
+  },
+  "rejilla-de-letras": {
+   "name": "Rejilla de letras",
+   "short": "Encuentra las palabras del tema escondidas en la rejilla.",
+   "long": "Todas las letras de la rejilla forman palabras de un mismo tema, escondidas como serpientes. Une letras vecinas para encontrarlas: cada letra es de una sola palabra."
+  },
+  "escalera-de-palabras": {
+   "name": "Escalera de palabras",
+   "short": "Baja de una palabra a otra cambiando una letra en cada peldaño.",
+   "long": "Arriba y abajo hay dos palabras. Cada peldaño de en medio es otra palabra que cambia una sola letra de la de arriba, y su pista te dice cuál es."
+  },
+  "criptograma": {
+   "name": "Criptograma",
+   "short": "Descubre el refrán escondido: cada número es una letra.",
+   "long": "Un refrán conocido con cada letra cambiada por un número: la misma letra, siempre el mismo número. Averigua qué letra va con cada número hasta leer la frase entera."
+  },
+  "cajas": {
+   "name": "Cajas",
+   "short": "Empuja todas las cajas hasta sus sitios.",
+   "long": "Mueve al personaje y empuja las cajas hasta las marcas. Solo se puede empujar, nunca tirar, y de una en una: piensa antes de meter una caja en una esquina."
+  },
+  "klotski": {
+   "name": "Rescata la pieza",
+   "short": "Desliza las piezas para sacar la grande por la salida.",
+   "long": "Un puzle de bloques deslizantes de toda la vida: en una caja hay piezas de distintos tamaños y una grande roja. Hay que moverlas por los huecos, sin levantarlas ni girarlas, hasta sacar la grande por la salida de abajo."
+  },
+  "atasco": {
+   "name": "Atasco",
+   "short": "Abre paso al coche rojo moviendo coches y camiones.",
+   "long": "Un aparcamiento lleno de coches y camiones. Cada uno solo puede avanzar o retroceder en su dirección. Muévelos hasta que el coche rojo pueda salir por la salida de la derecha."
+  },
+  "senku": {
+   "name": "Senku",
+   "short": "Salta fichas hasta dejar solo una.",
+   "long": "El clásico solitario de fichas: una ficha salta por encima de una vecina a un hueco libre justo detrás, y la ficha saltada se retira. Hay que acabar con una sola ficha en el tablero."
+  },
+  "apaga-las-luces": {
+   "name": "Apaga las luces",
+   "short": "Apaga todas las luces: cada toque cambia también las de al lado.",
+   "long": "Al tocar una luz cambia ella y sus cuatro vecinas: las encendidas se apagan y las apagadas se encienden. Déjalo todo a oscuras."
+  },
+  "tuberias": {
+   "name": "Tuberías",
+   "short": "Gira las piezas hasta que el agua llegue a todas.",
+   "long": "Cada pieza es un trozo de tubería. Gírala con un toque hasta que todas encajen: el agua sale de la fuente y tiene que llegar a todas las piezas, sin ninguna salida suelta."
+  },
+  "mates-rapidas": {
+   "name": "Mates rápidas",
+   "short": "Un minuto de cuentas: toca la respuesta buena antes de que se acabe el tiempo.",
+   "long": "Sale una cuenta con cuatro respuestas y tienes un minuto para acertar todas las que puedas. Cada acierto suma puntos; cada fallo te quita segundos."
+  },
+  "codigo-secreto": {
+   "name": "Código secreto",
+   "short": "Deduce el código de colores con las pistas de los intentos.",
+   "long": "Arriba hay intentos ya hechos y lo que respondió cada uno: cuántas fichas están bien puestas y cuántas son de un color que está, pero en otro sitio. Con todos ellos solo encaja un código: averígualo."
+  },
+  "rectangulos": {
+   "name": "Rectángulos",
+   "short": "Divide el tablero en rectángulos, cada uno del tamaño de su número.",
+   "long": "Parte todo el tablero en rectángulos. Cada rectángulo tiene un solo número, y ese número dice cuántas casillas tiene."
+  },
+  "binario": {
+   "name": "Binario",
+   "short": "Rellena con fichas rojas y azules: nunca tres iguales seguidas.",
+   "long": "Completa la cuadrícula con fichas rojas y azules. En cada fila y columna hay tantas rojas como azules, nunca tres iguales seguidas y no se repite ninguna fila ni columna."
+  },
+  "futoshiki": {
+   "name": "Futoshiki",
+   "short": "Rellena con números y respeta los signos entre casillas.",
+   "long": "Cada casilla lleva un número de 1 a N, sin repetirlo en su fila ni en su columna. Los signos entre dos casillas dicen cuál de las dos es mayor."
   },
   "puentes": {
    "name": "Puentes",
@@ -361,6 +476,11 @@
    "name": "Cinquillo",
    "short": "The 5 leads: Cinquillo (Spain) or Cinque (Italy).",
    "long": "The player with the 5 of coins goes first. Play cards of the same suit, one next to the other, until you have none left."
+  },
+  "mus": {
+   "name": "Mus",
+   "short": "In pairs with signals: grande, chica, pares and juego.",
+   "long": "Classic Spanish mus: you and your partner against two rivals. Call mus to change cards, bet in each round and watch your partner’s signals. The first pair to 40 stones wins."
   },
   "escoba": {
    "name": "Escoba",
@@ -507,6 +627,21 @@
    "short": "Get the ball in the hole in as few strokes as you can.",
    "long": "Aim with your finger and slide the power to hit the ball. Get it in the hole in as few strokes as you can, hole after hole."
   },
+  "canastas": {
+   "name": "Baskets",
+   "short": "Sink shot after shot, dodging the obstacles.",
+   "long": "Drag back and let go to shoot the ball. Every shot is from a different spot and brings its own obstacles: crates, beams, bumpers, a defender’s hand, wind and moving hoops. String baskets together to multiply your points."
+  },
+  "penaltis": {
+   "name": "Penalties",
+   "short": "Shoot at goal and beat the keeper, the wall and the obstacles.",
+   "long": "Drag back and let go to shoot: the longer the swipe, the higher it goes. Every kick brings its own: penalties, free kicks with a wall, boards in the goal and targets worth extra points. String goals together to multiply your points."
+  },
+  "pinball": {
+   "name": "Pinball",
+   "short": "Work the flippers and score all you can with three balls.",
+   "long": "Launch the ball, work the flippers and don’t let it fall. The bumpers bounce it, the targets drop and the lights at the top raise the multiplier. You have three balls to set your record."
+  },
   "caminos": {
    "name": "Paths",
    "short": "Connect the colors and cover the whole board.",
@@ -586,6 +721,101 @@
    "name": "KenKen",
    "short": "Fill the board: in each cage the math has to add up and numbers cannot be repeated.",
    "long": "You fill the board with numbers that cannot be repeated in the same row or the same column. The thick lines mark cages: in each one, the numbers have to add, subtract, multiply or divide up to the target in the corner."
+  },
+  "tiro-con-arco": {
+   "name": "Archery",
+   "short": "Shoot arrows at the center of the target, against the wind.",
+   "long": "Pull down to draw the bow, aim and let go. At first your hand holds steady, but your arm gets tired, and the wind pushes the arrow: aim into it. Five ends of three arrows, at 18, 30 or 50 meters. With obstacles, every end brings things to dodge."
+  },
+  "dardos": {
+   "name": "Darts",
+   "short": "Throw darts at the board: score points or play 501, Cricket and more.",
+   "long": "Swipe up to throw: the dart goes where the swipe points, and the faster it is, the higher it goes. Play Points, 501, 301, Cricket, Around the Clock or Shanghai, alone or with friends."
+  },
+  "bolos": {
+   "name": "Bowling",
+   "short": "Roll the ball and knock down every pin.",
+   "long": "Swipe your finger to roll the ball down the lane: your swipe sets the direction, the speed and the spin. There are ten frames, and strikes and spares score extra. With obstacles, every frame brings things to dodge."
+  },
+  "molino": {
+   "name": "Nine Men’s Morris",
+   "short": "Line up three pieces and take your rival’s pieces.",
+   "long": "Place your nine pieces in turns, then move them along the lines. Every time you line up three you make a mill and take one of your rival’s pieces. Whoever leaves the rival with two pieces or no moves wins."
+  },
+  "puntos-y-cajas": {
+   "name": "Dots and Boxes",
+   "short": "Join dots and close more boxes than your rival.",
+   "long": "Taking turns, each player draws a line between two neighboring dots. Whoever closes the fourth side of a box keeps it and draws again. Whoever closes the most boxes wins."
+  },
+  "rejilla-de-letras": {
+   "name": "Letter Grid",
+   "short": "Find the theme’s words hidden in the grid.",
+   "long": "All the letters of the grid make words of one theme, hidden like snakes. Join neighboring letters to find them: each letter belongs to just one word."
+  },
+  "escalera-de-palabras": {
+   "name": "Word Ladder",
+   "short": "Climb down from one word to another, changing one letter on each rung.",
+   "long": "There is a word at the top and one at the bottom. Each rung in between is another word that changes a single letter of the one above, and its clue tells you which it is."
+  },
+  "criptograma": {
+   "name": "Cryptogram",
+   "short": "Uncover the hidden saying: each number is a letter.",
+   "long": "A well-known saying with each letter swapped for a number: the same letter, always the same number. Work out which letter goes with each number until you can read the whole phrase."
+  },
+  "cajas": {
+   "name": "Boxes",
+   "short": "Push every box onto its spot.",
+   "long": "Move the character and push the boxes onto the marks. You can only push, never pull, and one at a time: think before putting a box in a corner."
+  },
+  "klotski": {
+   "name": "Free the block",
+   "short": "Slide the pieces to get the big one out through the exit.",
+   "long": "A classic sliding block puzzle: a box holds pieces of different sizes and a big red one. Move them through the gaps, without lifting or turning them, until the big one leaves through the exit below."
+  },
+  "atasco": {
+   "name": "Traffic jam",
+   "short": "Clear the way for the red car by moving cars and trucks.",
+   "long": "A car park full of cars and trucks. Each one can only move forward or back in its own direction. Move them until the red car can leave through the exit on the right."
+  },
+  "senku": {
+   "name": "Peg solitaire",
+   "short": "Jump pegs until only one is left.",
+   "long": "The classic peg solitaire: a peg jumps over a neighbor into a free hole right behind it, and the jumped peg is removed. You must end with a single peg on the board."
+  },
+  "apaga-las-luces": {
+   "name": "Lights Out",
+   "short": "Turn off all the lights: each tap also flips the ones next to it.",
+   "long": "Tapping a light flips it and its four neighbors: lit ones go out and dark ones light up. Leave everything dark."
+  },
+  "tuberias": {
+   "name": "Pipes",
+   "short": "Turn the pieces until the water reaches them all.",
+   "long": "Each piece is a bit of pipe. Turn it with a tap until they all fit: the water flows from the source and must reach every piece, with no loose ends."
+  },
+  "mates-rapidas": {
+   "name": "Quick Math",
+   "short": "A minute of sums: tap the right answer before time runs out.",
+   "long": "A sum comes up with four answers and you have a minute to get as many right as you can. Each right answer scores points; each wrong one costs you seconds."
+  },
+  "codigo-secreto": {
+   "name": "Secret Code",
+   "short": "Work out the color code from the clues of the guesses.",
+   "long": "Above are guesses already made and what each one got: how many pegs are in the right place and how many are a color in the code but in another place. Only one code fits them all: find it."
+  },
+  "rectangulos": {
+   "name": "Rectangles",
+   "short": "Split the board into rectangles, each the size of its number.",
+   "long": "Divide the whole board into rectangles. Each rectangle has exactly one number, and that number tells how many cells it has."
+  },
+  "binario": {
+   "name": "Binary",
+   "short": "Fill with red and blue tokens: never three alike in a row.",
+   "long": "Complete the grid with red and blue tokens. Every row and column has as many red as blue, never three alike in a row, and no row or column repeats."
+  },
+  "futoshiki": {
+   "name": "Futoshiki",
+   "short": "Fill in numbers and respect the signs between cells.",
+   "long": "Each cell holds a number from 1 to N, never repeated in its row or column. The signs between two cells tell you which one is bigger."
   },
   "puentes": {
    "name": "Bridges",
@@ -673,6 +903,11 @@
    "name": "Cinquillo",
    "short": "Sai o 5: Cinquillo (Espanha) ou Cinque (Itália).",
    "long": "Sai quem tiver o 5 de ouros. Encaixe cartas do mesmo naipe, uma ao lado da outra, até ficar sem nenhuma."
+  },
+  "mus": {
+   "name": "Mus",
+   "short": "Em duplas com sinais: grande, chica, pares e juego.",
+   "long": "O mus clássico: você e seu parceiro contra dois rivais. Peça mus para trocar cartas, aposte em cada lance e preste atenção aos sinais do seu parceiro. Ganha a dupla que chegar primeiro a 40 pedras."
   },
   "escoba": {
    "name": "Escoba",
@@ -819,6 +1054,21 @@
    "short": "Coloque a bola no buraco com o menor número de tacadas.",
    "long": "Mire com o dedo e deslize a força para lançar a bola. Coloque-a no buraco com o menor número de tacadas, buraco após buraco."
   },
+  "canastas": {
+   "name": "Cestas",
+   "short": "Acerte arremesso após arremesso desviando dos obstáculos.",
+   "long": "Arraste para trás e solte para lançar a bola. Cada arremesso sai de um lugar diferente e traz seus obstáculos: caixas, vigas, para-choques, a mão de um defensor, vento e aros que se movem. Encadeie cestas para multiplicar os pontos."
+  },
+  "penaltis": {
+   "name": "Pênaltis",
+   "short": "Chute ao gol e supere o goleiro, a barreira e os obstáculos.",
+   "long": "Arraste para trás e solte para chutar: quanto mais longo o gesto, mais alto vai. Cada chute traz o seu: pênaltis, faltas com barreira, tábuas no gol e alvos que dão pontos extras. Encadeie gols para multiplicar os pontos."
+  },
+  "pinball": {
+   "name": "Pinball",
+   "short": "Mexa as palhetas e faça todos os pontos que puder com três bolas.",
+   "long": "Lance a bola, mexa as palhetas e não a deixe cair. Os bumpers a rebatem, os alvos caem e as luzes de cima aumentam o multiplicador. Você tem três bolas para fazer seu recorde."
+  },
   "caminos": {
    "name": "Caminhos",
    "short": "Una as cores e cubra o tabuleiro inteiro.",
@@ -898,6 +1148,101 @@
    "name": "KenKen",
    "short": "Preencha o tabuleiro: em cada jaula a conta tem que bater e não se podem repetir números.",
    "long": "Você preenche o tabuleiro com números que não se podem repetir na mesma linha nem na mesma coluna. As linhas grossas marcam jaulas: em cada uma, os números têm que somar, subtrair, multiplicar ou dividir até o objetivo do canto."
+  },
+  "tiro-con-arco": {
+   "name": "Tiro com arco",
+   "short": "Atire flechas no centro do alvo, com o vento contra.",
+   "long": "Puxe para baixo para tensionar o arco, mire e solte. No começo a mão aguenta firme, mas o braço cansa, e o vento empurra a flecha: mire contra ele. Cinco séries de três flechas, a 18, 30 ou 50 metros. Com obstáculos, cada série traz coisas para desviar."
+  },
+  "dardos": {
+   "name": "Dardos",
+   "short": "Lance dardos no alvo: some pontos ou jogue 501, Cricket e mais.",
+   "long": "Deslize para cima para lançar: o dardo vai para onde o gesto aponta, e quanto mais rápido, mais alto. Jogue Pontos, 501, 301, Cricket, Volta ao relógio ou Xangai, sozinho ou com amigos."
+  },
+  "bolos": {
+   "name": "Boliche",
+   "short": "Lance a bola e derrube todos os pinos.",
+   "long": "Deslize o dedo para lançar a bola pela pista: o gesto decide a direção, a força e o efeito. São dez frames, e os strikes e spares somam pontos extras. Com obstáculos, cada frame traz coisas para desviar."
+  },
+  "molino": {
+   "name": "Trilha",
+   "short": "Coloque três peças em linha e tire peças do rival.",
+   "long": "Coloque suas nove peças, cada um na sua vez, e depois mova-as pelas linhas. Cada vez que você põe três em linha faz uma trilha e tira uma peça do rival. Ganha quem deixa o rival com duas peças ou sem poder mover."
+  },
+  "puntos-y-cajas": {
+   "name": "Pontinhos",
+   "short": "Ligue pontos e feche mais quadrados que o seu rival.",
+   "long": "Cada um na sua vez desenha um traço entre dois pontos vizinhos. Quem fecha o quarto lado de um quadrado fica com ele e desenha de novo. Ganha quem fecha mais quadrados."
+  },
+  "rejilla-de-letras": {
+   "name": "Grade de letras",
+   "short": "Encontre as palavras do tema escondidas na grade.",
+   "long": "Todas as letras da grade formam palavras de um mesmo tema, escondidas como cobras. Ligue letras vizinhas para encontrá-las: cada letra é de uma só palavra."
+  },
+  "escalera-de-palabras": {
+   "name": "Escada de palavras",
+   "short": "Desça de uma palavra a outra mudando uma letra em cada degrau.",
+   "long": "Em cima e embaixo há duas palavras. Cada degrau no meio é outra palavra que muda uma só letra da de cima, e a dica diz qual é."
+  },
+  "criptograma": {
+   "name": "Criptograma",
+   "short": "Descubra o ditado escondido: cada número é uma letra.",
+   "long": "Um ditado conhecido com cada letra trocada por um número: a mesma letra, sempre o mesmo número. Descubra qual letra vai com cada número até ler a frase inteira."
+  },
+  "cajas": {
+   "name": "Caixas",
+   "short": "Empurre todas as caixas até os seus lugares.",
+   "long": "Mova o personagem e empurre as caixas até as marcas. Só dá para empurrar, nunca puxar, e uma de cada vez: pense antes de colocar uma caixa num canto."
+  },
+  "klotski": {
+   "name": "Resgate a peça",
+   "short": "Deslize as peças para tirar a grande pela saída.",
+   "long": "Um clássico de blocos deslizantes: numa caixa há peças de tamanhos diferentes e uma grande vermelha. Mova-as pelos espaços, sem levantar nem girar, até tirar a grande pela saída de baixo."
+  },
+  "atasco": {
+   "name": "Engarrafamento",
+   "short": "Abra caminho para o carro vermelho movendo carros e caminhões.",
+   "long": "Um estacionamento cheio de carros e caminhões. Cada um só pode avançar ou recuar na sua direção. Mova-os até o carro vermelho poder sair pela saída da direita."
+  },
+  "senku": {
+   "name": "Resta um",
+   "short": "Pule peças até sobrar só uma.",
+   "long": "O clássico resta um: uma peça pula por cima de uma vizinha para um buraco livre logo atrás, e a peça pulada sai. Tem que acabar com uma só peça no tabuleiro."
+  },
+  "apaga-las-luces": {
+   "name": "Apague as luzes",
+   "short": "Apague todas as luzes: cada toque também muda as do lado.",
+   "long": "Ao tocar uma luz, mudam ela e suas quatro vizinhas: as acesas se apagam e as apagadas se acendem. Deixe tudo no escuro."
+  },
+  "tuberias": {
+   "name": "Canos",
+   "short": "Gire as peças até a água chegar a todas.",
+   "long": "Cada peça é um pedaço de cano. Gire com um toque até todas encaixarem: a água sai da fonte e tem que chegar a todas as peças, sem nenhuma saída solta."
+  },
+  "mates-rapidas": {
+   "name": "Contas rápidas",
+   "short": "Um minuto de contas: toque a resposta certa antes que o tempo acabe.",
+   "long": "Aparece uma conta com quatro respostas e você tem um minuto para acertar o máximo que puder. Cada acerto soma pontos; cada erro tira segundos."
+  },
+  "codigo-secreto": {
+   "name": "Código secreto",
+   "short": "Deduza o código de cores com as pistas das tentativas.",
+   "long": "Em cima há tentativas já feitas e o que cada uma recebeu: quantas fichas estão no lugar certo e quantas são de uma cor que está, mas em outro lugar. Com todas elas só encaixa um código: descubra qual."
+  },
+  "rectangulos": {
+   "name": "Retângulos",
+   "short": "Divida o tabuleiro em retângulos, cada um do tamanho do seu número.",
+   "long": "Divida todo o tabuleiro em retângulos. Cada retângulo tem um só número, e esse número diz quantas casas ele tem."
+  },
+  "binario": {
+   "name": "Binário",
+   "short": "Preencha com fichas vermelhas e azuis: nunca três iguais seguidas.",
+   "long": "Complete a grade com fichas vermelhas e azuis. Cada linha e coluna tem tantas vermelhas quanto azuis, nunca três iguais seguidas e nenhuma linha ou coluna se repete."
+  },
+  "futoshiki": {
+   "name": "Futoshiki",
+   "short": "Preencha com números e respeite os sinais entre as casas.",
+   "long": "Cada casa leva um número de 1 a N, sem repetir na linha nem na coluna. Os sinais entre duas casas dizem qual delas é maior."
   },
   "puentes": {
    "name": "Pontes",
@@ -985,6 +1330,11 @@
    "name": "Cinquillo",
    "short": "Esce il 5: Cinquillo (Spagna) o Cinque (Italia).",
    "long": "Esce chi ha il 5 di ori. Incastra carte dello stesso seme, una accanto all’altra, finché non ne hai più nessuna."
+  },
+  "mus": {
+   "name": "Mus",
+   "short": "A coppie con i segnali: grande, chica, pares e juego.",
+   "long": "Il mus di sempre: tu e il tuo compagno contro due avversari. Chiedi mus per cambiare carte, punta in ogni fase e guarda i segnali del tuo compagno. Vince la coppia che arriva prima a 40 pietre."
   },
   "escoba": {
    "name": "Escoba",
@@ -1131,6 +1481,21 @@
    "short": "Manda la pallina in buca con meno colpi possibile.",
    "long": "Mira con il dito e scorri la forza per tirare la pallina. Mandala in buca con meno colpi possibile, buca dopo buca."
   },
+  "canastas": {
+   "name": "Canestri",
+   "short": "Fai canestro tiro dopo tiro schivando gli ostacoli.",
+   "long": "Trascina indietro e lascia per tirare la palla. Ogni tiro parte da un punto diverso e porta i suoi ostacoli: casse, travi, respingenti, la mano di un difensore, vento e canestri che si muovono. Infila canestri di fila per moltiplicare i punti."
+  },
+  "penaltis": {
+   "name": "Rigori",
+   "short": "Tira in porta e supera il portiere, la barriera e gli ostacoli.",
+   "long": "Trascina indietro e lascia per calciare: più lungo è il gesto, più va in alto. Ogni tiro porta il suo: rigori, punizioni con barriera, tavole nella porta e bersagli che danno punti extra. Segna di fila per moltiplicare i punti."
+  },
+  "pinball": {
+   "name": "Flipper",
+   "short": "Muovi le alette e fai più punti che puoi con tre palle.",
+   "long": "Lancia la palla, muovi le alette e non farla cadere. I funghi la respingono, i bersagli cadono e le luci in alto alzano il moltiplicatore. Hai tre palle per fare il tuo record."
+  },
   "caminos": {
    "name": "Percorsi",
    "short": "Unisci i colori e copri tutto il tabellone.",
@@ -1210,6 +1575,101 @@
    "name": "KenKen",
    "short": "Riempi il tabellone: in ogni gabbia il conto deve tornare e non si possono ripetere numeri.",
    "long": "Riempi il tabellone con numeri che non si possono ripetere nella stessa riga né nella stessa colonna. Le linee spesse segnano gabbie: in ognuna, i numeri devono sommare, sottrarre, moltiplicare o dividere fino all’obiettivo dell’angolo."
+  },
+  "tiro-con-arco": {
+   "name": "Tiro con l’arco",
+   "short": "Tira frecce al centro del bersaglio, con il vento contro.",
+   "long": "Tira verso il basso per tendere l’arco, mira e lascia. All’inizio la mano è ferma, ma il braccio si stanca, e il vento spinge la freccia: mira controvento. Cinque volée di tre frecce, a 18, 30 o 50 metri. Con ostacoli, ogni volée porta cose da schivare."
+  },
+  "dardos": {
+   "name": "Freccette",
+   "short": "Lancia freccette sul bersaglio: fai punti o gioca a 501, Cricket e altro.",
+   "long": "Scorri verso l’alto per lanciare: la freccetta va dove punta il gesto, e più è veloce, più sale. Gioca a Punti, 501, 301, Cricket, Giro dell’orologio o Shanghai, da solo o con gli amici."
+  },
+  "bolos": {
+   "name": "Bowling",
+   "short": "Lancia la palla e abbatti tutti i birilli.",
+   "long": "Scorri il dito per lanciare la palla sulla corsia: il gesto decide direzione, forza ed effetto. Sono dieci frame, e strike e spare danno punti in più. Con ostacoli, ogni frame porta cose da schivare."
+  },
+  "molino": {
+   "name": "Mulino",
+   "short": "Metti tre pedine in fila e togli pedine al rivale.",
+   "long": "Piazza a turno le tue nove pedine e poi muovile lungo le linee. Ogni volta che metti tre in fila fai mulino e togli una pedina al rivale. Vince chi lo lascia con due pedine o senza mosse."
+  },
+  "puntos-y-cajas": {
+   "name": "Punti e quadrati",
+   "short": "Unisci i punti e chiudi più quadrati del tuo rivale.",
+   "long": "A turno, ognuno traccia una linea tra due punti vicini. Chi chiude il quarto lato di un quadrato lo tiene e traccia di nuovo. Vince chi chiude più quadrati."
+  },
+  "rejilla-de-letras": {
+   "name": "Griglia di lettere",
+   "short": "Trova le parole del tema nascoste nella griglia.",
+   "long": "Tutte le lettere della griglia formano parole di uno stesso tema, nascoste come serpenti. Unisci lettere vicine per trovarle: ogni lettera è di una sola parola."
+  },
+  "escalera-de-palabras": {
+   "name": "Scala di parole",
+   "short": "Scendi da una parola all’altra cambiando una lettera a ogni gradino.",
+   "long": "In alto e in basso ci sono due parole. Ogni gradino in mezzo è un’altra parola che cambia una sola lettera di quella sopra, e il suo indizio ti dice quale."
+  },
+  "criptograma": {
+   "name": "Crittogramma",
+   "short": "Scopri il proverbio nascosto: ogni numero è una lettera.",
+   "long": "Un proverbio famoso con ogni lettera sostituita da un numero: la stessa lettera, sempre lo stesso numero. Scopri quale lettera va con ogni numero fino a leggere tutta la frase."
+  },
+  "cajas": {
+   "name": "Scatole",
+   "short": "Spingi tutte le scatole al loro posto.",
+   "long": "Muovi il personaggio e spingi le scatole sui segni. Si può solo spingere, mai tirare, e una alla volta: pensaci prima di mettere una scatola in un angolo."
+  },
+  "klotski": {
+   "name": "Salva il blocco",
+   "short": "Fai scorrere i pezzi per far uscire quello grande.",
+   "long": "Un classico dei blocchi scorrevoli: in una scatola ci sono pezzi di varie misure e uno grande rosso. Spostali negli spazi, senza sollevarli né girarli, finché quello grande esce dall’uscita in basso."
+  },
+  "atasco": {
+   "name": "Ingorgo",
+   "short": "Libera la strada all’auto rossa spostando auto e camion.",
+   "long": "Un parcheggio pieno di auto e camion. Ognuno può solo avanzare o arretrare nella sua direzione. Spostali finché l’auto rossa può uscire a destra."
+  },
+  "senku": {
+   "name": "Solitario della dama",
+   "short": "Salta le pedine finché ne resta una sola.",
+   "long": "Il classico solitario: una pedina salta sopra una vicina in un buco libero subito dietro, e la pedina saltata si toglie. Devi finire con una sola pedina sul tavoliere."
+  },
+  "apaga-las-luces": {
+   "name": "Spegni le luci",
+   "short": "Spegni tutte le luci: ogni tocco cambia anche quelle accanto.",
+   "long": "Toccando una luce cambiano lei e le sue quattro vicine: quelle accese si spengono e quelle spente si accendono. Lascia tutto al buio."
+  },
+  "tuberias": {
+   "name": "Tubi",
+   "short": "Gira i pezzi finché l’acqua non arriva a tutti.",
+   "long": "Ogni pezzo è un tratto di tubo. Giralo con un tocco finché tutti si incastrano: l’acqua esce dalla sorgente e deve arrivare a tutti i pezzi, senza uscite libere."
+  },
+  "mates-rapidas": {
+   "name": "Calcoli veloci",
+   "short": "Un minuto di calcoli: tocca la risposta giusta prima che finisca il tempo.",
+   "long": "Esce un calcolo con quattro risposte e hai un minuto per indovinarne più che puoi. Ogni risposta giusta dà punti, ogni errore ti toglie secondi."
+  },
+  "codigo-secreto": {
+   "name": "Codice segreto",
+   "short": "Deduci il codice di colori dagli indizi dei tentativi.",
+   "long": "In alto ci sono tentativi già fatti e cosa ha risposto ognuno: quante pedine sono al posto giusto e quante sono di un colore che c’è, ma in un altro posto. Con tutti insieme va bene un solo codice: scoprilo."
+  },
+  "rectangulos": {
+   "name": "Rettangoli",
+   "short": "Dividi il tabellone in rettangoli, ognuno grande quanto il suo numero.",
+   "long": "Dividi tutto il tabellone in rettangoli. Ogni rettangolo ha un solo numero, e quel numero dice quante caselle ha."
+  },
+  "binario": {
+   "name": "Binario",
+   "short": "Riempi con gettoni rossi e blu: mai tre uguali di fila.",
+   "long": "Completa la griglia con gettoni rossi e blu. Ogni riga e colonna ha tanti rossi quanti blu, mai tre uguali di fila e nessuna riga o colonna si ripete."
+  },
+  "futoshiki": {
+   "name": "Futoshiki",
+   "short": "Riempi con i numeri e rispetta i segni tra le caselle.",
+   "long": "Ogni casella ha un numero da 1 a N, senza ripeterlo nella sua riga né nella sua colonna. I segni tra due caselle dicono quale delle due è maggiore."
   },
   "puentes": {
    "name": "Ponti",
@@ -1297,6 +1757,11 @@
    "name": "Cinquillo",
    "short": "Le 5 ouvre le jeu : Cinquillo (Espagne) ou Cinque (Italie).",
    "long": "C’est celui qui a le 5 de deniers qui commence. Pose des cartes de la même couleur, l’une à côté de l’autre, jusqu’à n’en plus avoir."
+  },
+  "mus": {
+   "name": "Mus",
+   "short": "Par équipes avec des signes : grande, chica, pares et juego.",
+   "long": "Le mus de toujours : toi et ton partenaire contre deux adversaires. Demande mus pour changer des cartes, mise à chaque coup et observe les signes de ton partenaire. La paire qui arrive la première à 40 pierres gagne."
   },
   "escoba": {
    "name": "Escoba",
@@ -1443,6 +1908,21 @@
    "short": "Mets la balle dans le trou en le moins de coups possible.",
    "long": "Vise avec le doigt et glisse la puissance pour frapper la balle. Mets-la dans le trou en le moins de coups possible, trou après trou."
   },
+  "canastas": {
+   "name": "Paniers",
+   "short": "Marque tir après tir en évitant les obstacles.",
+   "long": "Tire vers l’arrière et lâche pour lancer le ballon. Chaque tir part d’un endroit différent et apporte ses obstacles : caisses, poutres, butoirs, la main d’un défenseur, du vent et des paniers qui bougent. Enchaîne les paniers pour multiplier les points."
+  },
+  "penaltis": {
+   "name": "Penaltys",
+   "short": "Tire au but et bats le gardien, le mur et les obstacles.",
+   "long": "Tire vers l’arrière et lâche pour frapper : plus le geste est long, plus il monte. Chaque tir apporte le sien : penaltys, coups francs avec mur, planches dans le but et cibles qui donnent des points en plus. Enchaîne les buts pour multiplier les points."
+  },
+  "pinball": {
+   "name": "Flipper",
+   "short": "Bouge les flippers et marque le plus de points possible avec trois billes.",
+   "long": "Lance la bille, bouge les flippers et ne la laisse pas tomber. Les champignons la renvoient, les cibles tombent et les lumières du haut augmentent le multiplicateur. Tu as trois billes pour faire ton record."
+  },
   "caminos": {
    "name": "Chemins",
    "short": "Relie les couleurs et couvre tout le plateau.",
@@ -1522,6 +2002,101 @@
    "name": "KenKen",
    "short": "Remplis le plateau : dans chaque cage le calcul doit coller et on ne peut pas répéter de chiffres.",
    "long": "Tu remplis le plateau avec des chiffres qu’on ne peut pas répéter dans la même ligne ni la même colonne. Les traits épais marquent des cages : dans chacune, les chiffres doivent additionner, soustraire, multiplier ou diviser jusqu’à l’objectif du coin."
+  },
+  "tiro-con-arco": {
+   "name": "Tir à l’arc",
+   "short": "Tire des flèches au centre de la cible, malgré le vent.",
+   "long": "Tire vers le bas pour bander l’arc, vise et lâche. Au début, la main tient bon, mais le bras se fatigue, et le vent pousse la flèche : vise contre lui. Cinq volées de trois flèches, à 18, 30 ou 50 mètres. Avec obstacles, chaque volée apporte des choses à éviter."
+  },
+  "dardos": {
+   "name": "Fléchettes",
+   "short": "Lance des fléchettes sur la cible : marque des points ou joue au 501, au Cricket et plus.",
+   "long": "Glisse vers le haut pour lancer : la fléchette part là où pointe le geste, et plus il est rapide, plus elle monte. Joue aux Points, au 501, au 301, au Cricket, au Tour de l’horloge ou au Shanghai, seul ou avec des amis."
+  },
+  "bolos": {
+   "name": "Bowling",
+   "short": "Lance la boule et fais tomber toutes les quilles.",
+   "long": "Glisse le doigt pour lancer la boule sur la piste : ton geste décide de la direction, de la force et de l’effet. Il y a dix carreaux, et les strikes et les spares rapportent des points en plus. Avec obstacles, chaque carreau apporte des choses à éviter."
+  },
+  "molino": {
+   "name": "Jeu du moulin",
+   "short": "Aligne trois pions et prends des pions à ton adversaire.",
+   "long": "Pose tes neuf pions chacun ton tour, puis déplace-les le long des lignes. Chaque fois que tu en alignes trois, tu fais un moulin et tu prends un pion à l’adversaire. Celui qui le laisse avec deux pions ou sans coup possible gagne."
+  },
+  "puntos-y-cajas": {
+   "name": "Petits carrés",
+   "short": "Relie des points et ferme plus de carrés que ton adversaire.",
+   "long": "Chacun son tour, on trace un trait entre deux points voisins. Qui ferme le quatrième côté d’un carré le garde et rejoue. Celui qui ferme le plus de carrés gagne."
+  },
+  "rejilla-de-letras": {
+   "name": "Grille de lettres",
+   "short": "Trouve les mots du thème cachés dans la grille.",
+   "long": "Toutes les lettres de la grille forment des mots d’un même thème, cachés comme des serpents. Relie des lettres voisines pour les trouver : chaque lettre appartient à un seul mot."
+  },
+  "escalera-de-palabras": {
+   "name": "Échelle de mots",
+   "short": "Descends d’un mot à l’autre en changeant une lettre à chaque barreau.",
+   "long": "Il y a un mot en haut et un en bas. Chaque barreau entre les deux est un autre mot qui change une seule lettre de celui du dessus, et son indice te dit lequel."
+  },
+  "criptograma": {
+   "name": "Cryptogramme",
+   "short": "Découvre le proverbe caché : chaque nombre est une lettre.",
+   "long": "Un proverbe connu où chaque lettre est remplacée par un nombre : la même lettre, toujours le même nombre. Trouve quelle lettre va avec chaque nombre jusqu’à lire toute la phrase."
+  },
+  "cajas": {
+   "name": "Caisses",
+   "short": "Pousse toutes les caisses jusqu’à leur place.",
+   "long": "Déplace le personnage et pousse les caisses sur les marques. On ne peut que pousser, jamais tirer, et une à la fois : réfléchis avant de mettre une caisse dans un coin."
+  },
+  "klotski": {
+   "name": "Libère le bloc",
+   "short": "Fais glisser les pièces pour sortir la grande par la sortie.",
+   "long": "Un classique des blocs coulissants : une boîte contient des pièces de tailles différentes et une grande rouge. Déplace-les dans les trous, sans les soulever ni les tourner, jusqu’à sortir la grande par la sortie du bas."
+  },
+  "atasco": {
+   "name": "Embouteillage",
+   "short": "Libère la voie à la voiture rouge en déplaçant voitures et camions.",
+   "long": "Un parking plein de voitures et de camions. Chacun ne peut qu’avancer ou reculer dans sa direction. Déplace-les jusqu’à ce que la voiture rouge puisse sortir à droite."
+  },
+  "senku": {
+   "name": "Solitaire",
+   "short": "Saute les pions jusqu’à n’en laisser qu’un.",
+   "long": "Le solitaire classique : un pion saute par-dessus un voisin dans un trou libre juste derrière, et le pion sauté est retiré. Il faut finir avec un seul pion sur le plateau."
+  },
+  "apaga-las-luces": {
+   "name": "Éteins les lumières",
+   "short": "Éteins toutes les lumières : chaque toucher change aussi celles d’à côté.",
+   "long": "Toucher une lumière la change, elle et ses quatre voisines : celles allumées s’éteignent et celles éteintes s’allument. Laisse tout dans le noir."
+  },
+  "tuberias": {
+   "name": "Tuyaux",
+   "short": "Tourne les pièces jusqu’à ce que l’eau arrive partout.",
+   "long": "Chaque pièce est un bout de tuyau. Tourne-la d’un toucher jusqu’à ce que tout s’emboîte : l’eau sort de la source et doit atteindre toutes les pièces, sans aucune sortie libre."
+  },
+  "mates-rapidas": {
+   "name": "Calcul éclair",
+   "short": "Une minute de calcul : touche la bonne réponse avant la fin du temps.",
+   "long": "Un calcul apparaît avec quatre réponses et tu as une minute pour en réussir le plus possible. Chaque bonne réponse rapporte des points, chaque erreur te coûte des secondes."
+  },
+  "codigo-secreto": {
+   "name": "Code secret",
+   "short": "Déduis le code de couleurs grâce aux indices des essais.",
+   "long": "En haut, il y a des essais déjà faits et leur réponse : combien de pions sont bien placés et combien sont d’une couleur présente mais ailleurs. Un seul code colle avec tous : trouve-le."
+  },
+  "rectangulos": {
+   "name": "Rectangles",
+   "short": "Découpe le plateau en rectangles, chacun de la taille de son nombre.",
+   "long": "Découpe tout le plateau en rectangles. Chaque rectangle a un seul nombre, qui indique combien de cases il contient."
+  },
+  "binario": {
+   "name": "Binaire",
+   "short": "Remplis avec des jetons rouges et bleus : jamais trois pareils à la suite.",
+   "long": "Complète la grille avec des jetons rouges et bleus. Chaque ligne et colonne a autant de rouges que de bleus, jamais trois pareils à la suite, et aucune ligne ni colonne ne se répète."
+  },
+  "futoshiki": {
+   "name": "Futoshiki",
+   "short": "Remplis avec des chiffres et respecte les signes entre les cases.",
+   "long": "Chaque case contient un chiffre de 1 à N, sans répétition dans sa ligne ni dans sa colonne. Les signes entre deux cases indiquent laquelle est la plus grande."
   },
   "puentes": {
    "name": "Ponts",
@@ -1609,6 +2184,11 @@
    "name": "Cinquillo",
    "short": "Die 5 eröffnet: Cinquillo (Spanien) oder Cinque (Italien).",
    "long": "Es beginnt, wer die 5 der Münzen hat. Lege Karten derselben Farbe nebeneinander, bis du keine mehr hast."
+  },
+  "mus": {
+   "name": "Mus",
+   "short": "Paarweise mit Zeichen: Grande, Chica, Pares und Juego.",
+   "long": "Mus wie immer: du und dein Partner gegen zwei Gegner. Ruf Mus, um Karten zu tauschen, setz in jeder Runde und achte auf die Zeichen deines Partners. Das Paar, das zuerst 40 Steine hat, gewinnt."
   },
   "escoba": {
    "name": "Escoba",
@@ -1755,6 +2335,21 @@
    "short": "Bring den Ball mit möglichst wenigen Schlägen ins Loch.",
    "long": "Ziel mit dem Finger und schieb die Kraft, um den Ball zu schlagen. Bring ihn mit möglichst wenigen Schlägen ins Loch, Loch für Loch."
   },
+  "canastas": {
+   "name": "Körbe",
+   "short": "Triff Wurf um Wurf und weich den Hindernissen aus.",
+   "long": "Zieh nach hinten und lass los, um den Ball zu werfen. Jeder Wurf kommt von einer anderen Stelle und bringt seine Hindernisse mit: Kisten, Balken, Prellpilze, die Hand eines Verteidigers, Wind und Körbe, die sich bewegen. Reih Körbe aneinander, um die Punkte zu vervielfachen."
+  },
+  "penaltis": {
+   "name": "Elfmeter",
+   "short": "Schieß aufs Tor und überwinde Torwart, Mauer und Hindernisse.",
+   "long": "Zieh nach hinten und lass los zum Schießen: Je länger die Bewegung, desto höher. Jeder Schuss bringt etwas mit: Elfmeter, Freistöße mit Mauer, Bretter im Tor und Zielscheiben mit Extrapunkten. Reih Tore aneinander, um die Punkte zu vervielfachen."
+  },
+  "pinball": {
+   "name": "Flipper",
+   "short": "Bewege die Flipper und hol mit drei Kugeln so viele Punkte wie möglich.",
+   "long": "Schieß die Kugel ab, bewege die Flipper und lass sie nicht fallen. Die Pilze schleudern sie zurück, die Ziele fallen um und die Lichter oben erhöhen den Multiplikator. Du hast drei Kugeln für deinen Rekord."
+  },
   "caminos": {
    "name": "Wege",
    "short": "Verbinde die Farben und bedecke das ganze Brett.",
@@ -1834,6 +2429,101 @@
    "name": "KenKen",
    "short": "Fülle das Brett: In jedem Käfig muss die Rechnung aufgehen und Zahlen dürfen nicht doppelt vorkommen.",
    "long": "Du füllst das Brett mit Zahlen, die in derselben Reihe und derselben Spalte nicht doppelt vorkommen dürfen. Die dicken Linien markieren Käfige: In jedem müssen die Zahlen plus, minus, mal oder geteilt das Ziel in der Ecke treffen."
+  },
+  "tiro-con-arco": {
+   "name": "Bogenschießen",
+   "short": "Schieß Pfeile in die Mitte der Scheibe, gegen den Wind.",
+   "long": "Zieh nach unten, um den Bogen zu spannen, ziel und lass los. Anfangs bleibt die Hand ruhig, aber der Arm wird müde, und der Wind treibt den Pfeil ab: Ziel gegen ihn. Fünf Passen mit drei Pfeilen, auf 18, 30 oder 50 Meter. Mit Hindernissen bringt jede Passe Dinge zum Ausweichen."
+  },
+  "dardos": {
+   "name": "Pfeile",
+   "short": "Wirf Pfeile auf die Scheibe: sammle Punkte oder spiel 501, Cricket und mehr.",
+   "long": "Wisch nach oben, um zu werfen: Der Pfeil fliegt dorthin, wohin die Geste zeigt, und je schneller, desto höher. Spiel Punkte, 501, 301, Cricket, Rund um die Uhr oder Shanghai, allein oder mit Freunden."
+  },
+  "bolos": {
+   "name": "Bowling",
+   "short": "Wirf die Kugel und räum alle Pins ab.",
+   "long": "Wisch mit dem Finger, um die Kugel über die Bahn zu rollen: Deine Geste bestimmt Richtung, Tempo und Effet. Es gibt zehn Frames, und Strikes und Spares bringen Extrapunkte. Mit Hindernissen bringt jeder Frame Dinge zum Ausweichen."
+  },
+  "molino": {
+   "name": "Mühle",
+   "short": "Bring drei Steine in eine Reihe und nimm dem Gegner Steine weg.",
+   "long": "Setzt abwechselnd eure neun Steine und zieht sie dann über die Linien. Jedes Mal, wenn du drei in eine Reihe bringst, hast du eine Mühle und nimmst dem Gegner einen Stein weg. Wer den Gegner auf zwei Steine bringt oder zugunfähig macht, gewinnt."
+  },
+  "puntos-y-cajas": {
+   "name": "Käsekästchen",
+   "short": "Verbinde Punkte und schließe mehr Kästchen als dein Gegner.",
+   "long": "Abwechselnd zieht jeder einen Strich zwischen zwei benachbarten Punkten. Wer die vierte Seite eines Kästchens schließt, bekommt es und zieht noch einmal. Wer die meisten Kästchen schließt, gewinnt."
+  },
+  "rejilla-de-letras": {
+   "name": "Buchstabengitter",
+   "short": "Finde die Wörter des Themas, die im Gitter versteckt sind.",
+   "long": "Alle Buchstaben im Gitter bilden Wörter zu einem Thema, versteckt wie Schlangen. Verbinde benachbarte Buchstaben, um sie zu finden: Jeder Buchstabe gehört zu genau einem Wort."
+  },
+  "escalera-de-palabras": {
+   "name": "Wortleiter",
+   "short": "Steig von einem Wort zum anderen hinab und ändere auf jeder Sprosse einen Buchstaben.",
+   "long": "Oben und unten steht je ein Wort. Jede Sprosse dazwischen ist ein anderes Wort, das einen einzigen Buchstaben des Worts darüber ändert, und ihr Hinweis sagt dir, welches."
+  },
+  "criptograma": {
+   "name": "Kryptogramm",
+   "short": "Finde das versteckte Sprichwort: Jede Zahl ist ein Buchstabe.",
+   "long": "Ein bekanntes Sprichwort, in dem jeder Buchstabe durch eine Zahl ersetzt ist: derselbe Buchstabe, immer dieselbe Zahl. Finde heraus, welcher Buchstabe zu welcher Zahl gehört, bis du den ganzen Satz lesen kannst."
+  },
+  "cajas": {
+   "name": "Kisten",
+   "short": "Schieb alle Kisten auf ihre Plätze.",
+   "long": "Bewege die Figur und schieb die Kisten auf die Markierungen. Man kann nur schieben, nie ziehen, und nur eine auf einmal: Überleg, bevor du eine Kiste in eine Ecke schiebst."
+  },
+  "klotski": {
+   "name": "Befreie den Block",
+   "short": "Schiebe die Teile, um das große durch den Ausgang zu bringen.",
+   "long": "Ein Schiebepuzzle-Klassiker: In einer Kiste liegen Teile verschiedener Größe und ein großes rotes. Schiebe sie durch die Lücken, ohne sie anzuheben oder zu drehen, bis das große unten hinauskommt."
+  },
+  "atasco": {
+   "name": "Stau",
+   "short": "Mach dem roten Auto den Weg frei, indem du Autos und Lkw verschiebst.",
+   "long": "Ein Parkplatz voller Autos und Lkw. Jedes Fahrzeug kann nur vor oder zurück in seiner Richtung. Schiebe sie, bis das rote Auto rechts hinausfahren kann."
+  },
+  "senku": {
+   "name": "Solitär",
+   "short": "Überspringe Steine, bis nur einer übrig ist.",
+   "long": "Das klassische Solitär: Ein Stein springt über einen Nachbarn in ein freies Loch direkt dahinter, und der übersprungene wird entfernt. Am Ende darf nur ein Stein übrig sein."
+  },
+  "apaga-las-luces": {
+   "name": "Licht aus",
+   "short": "Schalte alle Lichter aus: Jeder Tipp schaltet auch die daneben um.",
+   "long": "Ein Tipp auf ein Licht schaltet es und seine vier Nachbarn um: Brennende gehen aus, dunkle gehen an. Mach alles dunkel."
+  },
+  "tuberias": {
+   "name": "Rohre",
+   "short": "Drehe die Teile, bis das Wasser alle erreicht.",
+   "long": "Jedes Teil ist ein Stück Rohr. Drehe es mit einem Tippen, bis alle passen: Das Wasser kommt aus der Quelle und muss alle Teile erreichen, ohne offene Enden."
+  },
+  "mates-rapidas": {
+   "name": "Kopfrechnen",
+   "short": "Eine Minute Rechnen: Tippe die richtige Antwort, bevor die Zeit um ist.",
+   "long": "Eine Rechnung erscheint mit vier Antworten, und du hast eine Minute, um so viele wie möglich richtig zu lösen. Jede richtige Antwort bringt Punkte, jede falsche kostet Sekunden."
+  },
+  "codigo-secreto": {
+   "name": "Geheimcode",
+   "short": "Finde den Farbcode mithilfe der Hinweise der Versuche.",
+   "long": "Oben stehen schon gemachte Versuche und ihre Antwort: wie viele Steine richtig liegen und wie viele eine Farbe haben, die vorkommt, aber woanders. Nur ein Code passt zu allen: Finde ihn."
+  },
+  "rectangulos": {
+   "name": "Rechtecke",
+   "short": "Teile das Feld in Rechtecke, jedes so groß wie seine Zahl.",
+   "long": "Teile das ganze Feld in Rechtecke. Jedes Rechteck hat genau eine Zahl, und diese Zahl sagt, wie viele Felder es hat."
+  },
+  "binario": {
+   "name": "Binär",
+   "short": "Fülle mit roten und blauen Steinen: nie drei gleiche hintereinander.",
+   "long": "Fülle das Gitter mit roten und blauen Steinen. Jede Zeile und Spalte hat gleich viele rote und blaue, nie drei gleiche hintereinander, und keine Zeile oder Spalte wiederholt sich."
+  },
+  "futoshiki": {
+   "name": "Futoshiki",
+   "short": "Fülle Zahlen ein und beachte die Zeichen zwischen den Feldern.",
+   "long": "Jedes Feld hat eine Zahl von 1 bis N, ohne Wiederholung in Zeile oder Spalte. Die Zeichen zwischen zwei Feldern sagen, welches größer ist."
   },
   "puentes": {
    "name": "Brücken",

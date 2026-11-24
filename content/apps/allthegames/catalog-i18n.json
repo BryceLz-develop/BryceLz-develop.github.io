@@ -52,6 +52,10 @@
     "name": "Cinquillo",
     "short": "The 5 leads: Cinquillo (Spain) or Cinque (Italy)."
    },
+   "mus": {
+    "name": "Mus",
+    "short": "In pairs with signals: grande, chica, pares and juego."
+   },
    "escoba": {
     "name": "Escoba",
     "short": "Fishing to 15: Escoba (Spain) or Scopa (Italy)."
@@ -168,6 +172,18 @@
     "name": "Mini golf",
     "short": "Get the ball in the hole in as few strokes as you can."
    },
+   "canastas": {
+    "name": "Baskets",
+    "short": "Sink shot after shot, dodging the obstacles."
+   },
+   "penaltis": {
+    "name": "Penalties",
+    "short": "Shoot at goal and beat the keeper, the wall and the obstacles."
+   },
+   "pinball": {
+    "name": "Pinball",
+    "short": "Work the flippers and score all you can with three balls."
+   },
    "caminos": {
     "name": "Paths",
     "short": "Connect the colors and cover the whole board."
@@ -231,6 +247,82 @@
    "kenken": {
     "name": "KenKen",
     "short": "Fill the board: in each cage the math has to add up and numbers cannot be repeated."
+   },
+   "tiro-con-arco": {
+    "name": "Archery",
+    "short": "Shoot arrows at the center of the target, against the wind."
+   },
+   "dardos": {
+    "name": "Darts",
+    "short": "Throw darts at the board: score points or play 501, Cricket and more."
+   },
+   "bolos": {
+    "name": "Bowling",
+    "short": "Roll the ball and knock down every pin."
+   },
+   "molino": {
+    "name": "Nine Men’s Morris",
+    "short": "Line up three pieces and take your rival’s pieces."
+   },
+   "puntos-y-cajas": {
+    "name": "Dots and Boxes",
+    "short": "Join dots and close more boxes than your rival."
+   },
+   "rejilla-de-letras": {
+    "name": "Letter Grid",
+    "short": "Find the theme’s words hidden in the grid."
+   },
+   "escalera-de-palabras": {
+    "name": "Word Ladder",
+    "short": "Climb down from one word to another, changing one letter on each rung."
+   },
+   "criptograma": {
+    "name": "Cryptogram",
+    "short": "Uncover the hidden saying: each number is a letter."
+   },
+   "cajas": {
+    "name": "Boxes",
+    "short": "Push every box onto its spot."
+   },
+   "klotski": {
+    "name": "Free the block",
+    "short": "Slide the pieces to get the big one out through the exit."
+   },
+   "atasco": {
+    "name": "Traffic jam",
+    "short": "Clear the way for the red car by moving cars and trucks."
+   },
+   "senku": {
+    "name": "Peg solitaire",
+    "short": "Jump pegs until only one is left."
+   },
+   "apaga-las-luces": {
+    "name": "Lights Out",
+    "short": "Turn off all the lights: each tap also flips the ones next to it."
+   },
+   "tuberias": {
+    "name": "Pipes",
+    "short": "Turn the pieces until the water reaches them all."
+   },
+   "mates-rapidas": {
+    "name": "Quick Math",
+    "short": "A minute of sums: tap the right answer before time runs out."
+   },
+   "codigo-secreto": {
+    "name": "Secret Code",
+    "short": "Work out the color code from the clues of the guesses."
+   },
+   "rectangulos": {
+    "name": "Rectangles",
+    "short": "Split the board into rectangles, each the size of its number."
+   },
+   "binario": {
+    "name": "Binary",
+    "short": "Fill with red and blue tokens: never three alike in a row."
+   },
+   "futoshiki": {
+    "name": "Futoshiki",
+    "short": "Fill in numbers and respect the signs between cells."
    },
    "puentes": {
     "name": "Bridges",
@@ -314,6 +406,10 @@
    "cinquillo": {
     "name": "Cinquillo",
     "short": "Sai o 5: Cinquillo (Espanha) ou Cinque (Itália)."
+   },
+   "mus": {
+    "name": "Mus",
+    "short": "Em duplas com sinais: grande, chica, pares e juego."
    },
    "escoba": {
     "name": "Escoba",
@@ -431,6 +527,18 @@
     "name": "Minigolfe",
     "short": "Coloque a bola no buraco com o menor número de tacadas."
    },
+   "canastas": {
+    "name": "Cestas",
+    "short": "Acerte arremesso após arremesso desviando dos obstáculos."
+   },
+   "penaltis": {
+    "name": "Pênaltis",
+    "short": "Chute ao gol e supere o goleiro, a barreira e os obstáculos."
+   },
+   "pinball": {
+    "name": "Pinball",
+    "short": "Mexa as palhetas e faça todos os pontos que puder com três bolas."
+   },
    "caminos": {
     "name": "Caminhos",
     "short": "Una as cores e cubra o tabuleiro inteiro."
@@ -494,6 +602,82 @@
    "kenken": {
     "name": "KenKen",
     "short": "Preencha o tabuleiro: em cada jaula a conta tem que bater e não se podem repetir números."
+   },
+   "tiro-con-arco": {
+    "name": "Tiro com arco",
+    "short": "Atire flechas no centro do alvo, com o vento contra."
+   },
+   "dardos": {
+    "name": "Dardos",
+    "short": "Lance dardos no alvo: some pontos ou jogue 501, Cricket e mais."
+   },
+   "bolos": {
+    "name": "Boliche",
+    "short": "Lance a bola e derrube todos os pinos."
+   },
+   "molino": {
+    "name": "Trilha",
+    "short": "Coloque três peças em linha e tire peças do rival."
+   },
+   "puntos-y-cajas": {
+    "name": "Pontinhos",
+    "short": "Ligue pontos e feche mais quadrados que o seu rival."
+   },
+   "rejilla-de-letras": {
+    "name": "Grade de letras",
+    "short": "Encontre as palavras do tema escondidas na grade."
+   },
+   "escalera-de-palabras": {
+    "name": "Escada de palavras",
+    "short": "Desça de uma palavra a outra mudando uma letra em cada degrau."
+   },
+   "criptograma": {
+    "name": "Criptograma",
+    "short": "Descubra o ditado escondido: cada número é uma letra."
+   },
+   "cajas": {
+    "name": "Caixas",
+    "short": "Empurre todas as caixas até os seus lugares."
+   },
+   "klotski": {
+    "name": "Resgate a peça",
+    "short": "Deslize as peças para tirar a grande pela saída."
+   },
+   "atasco": {
+    "name": "Engarrafamento",
+    "short": "Abra caminho para o carro vermelho movendo carros e caminhões."
+   },
+   "senku": {
+    "name": "Resta um",
+    "short": "Pule peças até sobrar só uma."
+   },
+   "apaga-las-luces": {
+    "name": "Apague as luzes",
+    "short": "Apague todas as luzes: cada toque também muda as do lado."
+   },
+   "tuberias": {
+    "name": "Canos",
+    "short": "Gire as peças até a água chegar a todas."
+   },
+   "mates-rapidas": {
+    "name": "Contas rápidas",
+    "short": "Um minuto de contas: toque a resposta certa antes que o tempo acabe."
+   },
+   "codigo-secreto": {
+    "name": "Código secreto",
+    "short": "Deduza o código de cores com as pistas das tentativas."
+   },
+   "rectangulos": {
+    "name": "Retângulos",
+    "short": "Divida o tabuleiro em retângulos, cada um do tamanho do seu número."
+   },
+   "binario": {
+    "name": "Binário",
+    "short": "Preencha com fichas vermelhas e azuis: nunca três iguais seguidas."
+   },
+   "futoshiki": {
+    "name": "Futoshiki",
+    "short": "Preencha com números e respeite os sinais entre as casas."
    },
    "puentes": {
     "name": "Pontes",
@@ -577,6 +761,10 @@
    "cinquillo": {
     "name": "Cinquillo",
     "short": "Esce il 5: Cinquillo (Spagna) o Cinque (Italia)."
+   },
+   "mus": {
+    "name": "Mus",
+    "short": "A coppie con i segnali: grande, chica, pares e juego."
    },
    "escoba": {
     "name": "Escoba",
@@ -694,6 +882,18 @@
     "name": "Minigolf",
     "short": "Manda la pallina in buca con meno colpi possibile."
    },
+   "canastas": {
+    "name": "Canestri",
+    "short": "Fai canestro tiro dopo tiro schivando gli ostacoli."
+   },
+   "penaltis": {
+    "name": "Rigori",
+    "short": "Tira in porta e supera il portiere, la barriera e gli ostacoli."
+   },
+   "pinball": {
+    "name": "Flipper",
+    "short": "Muovi le alette e fai più punti che puoi con tre palle."
+   },
    "caminos": {
     "name": "Percorsi",
     "short": "Unisci i colori e copri tutto il tabellone."
@@ -757,6 +957,82 @@
    "kenken": {
     "name": "KenKen",
     "short": "Riempi il tabellone: in ogni gabbia il conto deve tornare e non si possono ripetere numeri."
+   },
+   "tiro-con-arco": {
+    "name": "Tiro con l’arco",
+    "short": "Tira frecce al centro del bersaglio, con il vento contro."
+   },
+   "dardos": {
+    "name": "Freccette",
+    "short": "Lancia freccette sul bersaglio: fai punti o gioca a 501, Cricket e altro."
+   },
+   "bolos": {
+    "name": "Bowling",
+    "short": "Lancia la palla e abbatti tutti i birilli."
+   },
+   "molino": {
+    "name": "Mulino",
+    "short": "Metti tre pedine in fila e togli pedine al rivale."
+   },
+   "puntos-y-cajas": {
+    "name": "Punti e quadrati",
+    "short": "Unisci i punti e chiudi più quadrati del tuo rivale."
+   },
+   "rejilla-de-letras": {
+    "name": "Griglia di lettere",
+    "short": "Trova le parole del tema nascoste nella griglia."
+   },
+   "escalera-de-palabras": {
+    "name": "Scala di parole",
+    "short": "Scendi da una parola all’altra cambiando una lettera a ogni gradino."
+   },
+   "criptograma": {
+    "name": "Crittogramma",
+    "short": "Scopri il proverbio nascosto: ogni numero è una lettera."
+   },
+   "cajas": {
+    "name": "Scatole",
+    "short": "Spingi tutte le scatole al loro posto."
+   },
+   "klotski": {
+    "name": "Salva il blocco",
+    "short": "Fai scorrere i pezzi per far uscire quello grande."
+   },
+   "atasco": {
+    "name": "Ingorgo",
+    "short": "Libera la strada all’auto rossa spostando auto e camion."
+   },
+   "senku": {
+    "name": "Solitario della dama",
+    "short": "Salta le pedine finché ne resta una sola."
+   },
+   "apaga-las-luces": {
+    "name": "Spegni le luci",
+    "short": "Spegni tutte le luci: ogni tocco cambia anche quelle accanto."
+   },
+   "tuberias": {
+    "name": "Tubi",
+    "short": "Gira i pezzi finché l’acqua non arriva a tutti."
+   },
+   "mates-rapidas": {
+    "name": "Calcoli veloci",
+    "short": "Un minuto di calcoli: tocca la risposta giusta prima che finisca il tempo."
+   },
+   "codigo-secreto": {
+    "name": "Codice segreto",
+    "short": "Deduci il codice di colori dagli indizi dei tentativi."
+   },
+   "rectangulos": {
+    "name": "Rettangoli",
+    "short": "Dividi il tabellone in rettangoli, ognuno grande quanto il suo numero."
+   },
+   "binario": {
+    "name": "Binario",
+    "short": "Riempi con gettoni rossi e blu: mai tre uguali di fila."
+   },
+   "futoshiki": {
+    "name": "Futoshiki",
+    "short": "Riempi con i numeri e rispetta i segni tra le caselle."
    },
    "puentes": {
     "name": "Ponti",
@@ -840,6 +1116,10 @@
    "cinquillo": {
     "name": "Cinquillo",
     "short": "Le 5 ouvre le jeu : Cinquillo (Espagne) ou Cinque (Italie)."
+   },
+   "mus": {
+    "name": "Mus",
+    "short": "Par équipes avec des signes : grande, chica, pares et juego."
    },
    "escoba": {
     "name": "Escoba",
@@ -957,6 +1237,18 @@
     "name": "Minigolf",
     "short": "Mets la balle dans le trou en le moins de coups possible."
    },
+   "canastas": {
+    "name": "Paniers",
+    "short": "Marque tir après tir en évitant les obstacles."
+   },
+   "penaltis": {
+    "name": "Penaltys",
+    "short": "Tire au but et bats le gardien, le mur et les obstacles."
+   },
+   "pinball": {
+    "name": "Flipper",
+    "short": "Bouge les flippers et marque le plus de points possible avec trois billes."
+   },
    "caminos": {
     "name": "Chemins",
     "short": "Relie les couleurs et couvre tout le plateau."
@@ -1020,6 +1312,82 @@
    "kenken": {
     "name": "KenKen",
     "short": "Remplis le plateau : dans chaque cage le calcul doit coller et on ne peut pas répéter de chiffres."
+   },
+   "tiro-con-arco": {
+    "name": "Tir à l’arc",
+    "short": "Tire des flèches au centre de la cible, malgré le vent."
+   },
+   "dardos": {
+    "name": "Fléchettes",
+    "short": "Lance des fléchettes sur la cible : marque des points ou joue au 501, au Cricket et plus."
+   },
+   "bolos": {
+    "name": "Bowling",
+    "short": "Lance la boule et fais tomber toutes les quilles."
+   },
+   "molino": {
+    "name": "Jeu du moulin",
+    "short": "Aligne trois pions et prends des pions à ton adversaire."
+   },
+   "puntos-y-cajas": {
+    "name": "Petits carrés",
+    "short": "Relie des points et ferme plus de carrés que ton adversaire."
+   },
+   "rejilla-de-letras": {
+    "name": "Grille de lettres",
+    "short": "Trouve les mots du thème cachés dans la grille."
+   },
+   "escalera-de-palabras": {
+    "name": "Échelle de mots",
+    "short": "Descends d’un mot à l’autre en changeant une lettre à chaque barreau."
+   },
+   "criptograma": {
+    "name": "Cryptogramme",
+    "short": "Découvre le proverbe caché : chaque nombre est une lettre."
+   },
+   "cajas": {
+    "name": "Caisses",
+    "short": "Pousse toutes les caisses jusqu’à leur place."
+   },
+   "klotski": {
+    "name": "Libère le bloc",
+    "short": "Fais glisser les pièces pour sortir la grande par la sortie."
+   },
+   "atasco": {
+    "name": "Embouteillage",
+    "short": "Libère la voie à la voiture rouge en déplaçant voitures et camions."
+   },
+   "senku": {
+    "name": "Solitaire",
+    "short": "Saute les pions jusqu’à n’en laisser qu’un."
+   },
+   "apaga-las-luces": {
+    "name": "Éteins les lumières",
+    "short": "Éteins toutes les lumières : chaque toucher change aussi celles d’à côté."
+   },
+   "tuberias": {
+    "name": "Tuyaux",
+    "short": "Tourne les pièces jusqu’à ce que l’eau arrive partout."
+   },
+   "mates-rapidas": {
+    "name": "Calcul éclair",
+    "short": "Une minute de calcul : touche la bonne réponse avant la fin du temps."
+   },
+   "codigo-secreto": {
+    "name": "Code secret",
+    "short": "Déduis le code de couleurs grâce aux indices des essais."
+   },
+   "rectangulos": {
+    "name": "Rectangles",
+    "short": "Découpe le plateau en rectangles, chacun de la taille de son nombre."
+   },
+   "binario": {
+    "name": "Binaire",
+    "short": "Remplis avec des jetons rouges et bleus : jamais trois pareils à la suite."
+   },
+   "futoshiki": {
+    "name": "Futoshiki",
+    "short": "Remplis avec des chiffres et respecte les signes entre les cases."
    },
    "puentes": {
     "name": "Ponts",
@@ -1103,6 +1471,10 @@
    "cinquillo": {
     "name": "Cinquillo",
     "short": "Die 5 eröffnet: Cinquillo (Spanien) oder Cinque (Italien)."
+   },
+   "mus": {
+    "name": "Mus",
+    "short": "Paarweise mit Zeichen: Grande, Chica, Pares und Juego."
    },
    "escoba": {
     "name": "Escoba",
@@ -1220,6 +1592,18 @@
     "name": "Minigolf",
     "short": "Bring den Ball mit möglichst wenigen Schlägen ins Loch."
    },
+   "canastas": {
+    "name": "Körbe",
+    "short": "Triff Wurf um Wurf und weich den Hindernissen aus."
+   },
+   "penaltis": {
+    "name": "Elfmeter",
+    "short": "Schieß aufs Tor und überwinde Torwart, Mauer und Hindernisse."
+   },
+   "pinball": {
+    "name": "Flipper",
+    "short": "Bewege die Flipper und hol mit drei Kugeln so viele Punkte wie möglich."
+   },
    "caminos": {
     "name": "Wege",
     "short": "Verbinde die Farben und bedecke das ganze Brett."
@@ -1283,6 +1667,82 @@
    "kenken": {
     "name": "KenKen",
     "short": "Fülle das Brett: In jedem Käfig muss die Rechnung aufgehen und Zahlen dürfen nicht doppelt vorkommen."
+   },
+   "tiro-con-arco": {
+    "name": "Bogenschießen",
+    "short": "Schieß Pfeile in die Mitte der Scheibe, gegen den Wind."
+   },
+   "dardos": {
+    "name": "Pfeile",
+    "short": "Wirf Pfeile auf die Scheibe: sammle Punkte oder spiel 501, Cricket und mehr."
+   },
+   "bolos": {
+    "name": "Bowling",
+    "short": "Wirf die Kugel und räum alle Pins ab."
+   },
+   "molino": {
+    "name": "Mühle",
+    "short": "Bring drei Steine in eine Reihe und nimm dem Gegner Steine weg."
+   },
+   "puntos-y-cajas": {
+    "name": "Käsekästchen",
+    "short": "Verbinde Punkte und schließe mehr Kästchen als dein Gegner."
+   },
+   "rejilla-de-letras": {
+    "name": "Buchstabengitter",
+    "short": "Finde die Wörter des Themas, die im Gitter versteckt sind."
+   },
+   "escalera-de-palabras": {
+    "name": "Wortleiter",
+    "short": "Steig von einem Wort zum anderen hinab und ändere auf jeder Sprosse einen Buchstaben."
+   },
+   "criptograma": {
+    "name": "Kryptogramm",
+    "short": "Finde das versteckte Sprichwort: Jede Zahl ist ein Buchstabe."
+   },
+   "cajas": {
+    "name": "Kisten",
+    "short": "Schieb alle Kisten auf ihre Plätze."
+   },
+   "klotski": {
+    "name": "Befreie den Block",
+    "short": "Schiebe die Teile, um das große durch den Ausgang zu bringen."
+   },
+   "atasco": {
+    "name": "Stau",
+    "short": "Mach dem roten Auto den Weg frei, indem du Autos und Lkw verschiebst."
+   },
+   "senku": {
+    "name": "Solitär",
+    "short": "Überspringe Steine, bis nur einer übrig ist."
+   },
+   "apaga-las-luces": {
+    "name": "Licht aus",
+    "short": "Schalte alle Lichter aus: Jeder Tipp schaltet auch die daneben um."
+   },
+   "tuberias": {
+    "name": "Rohre",
+    "short": "Drehe die Teile, bis das Wasser alle erreicht."
+   },
+   "mates-rapidas": {
+    "name": "Kopfrechnen",
+    "short": "Eine Minute Rechnen: Tippe die richtige Antwort, bevor die Zeit um ist."
+   },
+   "codigo-secreto": {
+    "name": "Geheimcode",
+    "short": "Finde den Farbcode mithilfe der Hinweise der Versuche."
+   },
+   "rectangulos": {
+    "name": "Rechtecke",
+    "short": "Teile das Feld in Rechtecke, jedes so groß wie seine Zahl."
+   },
+   "binario": {
+    "name": "Binär",
+    "short": "Fülle mit roten und blauen Steinen: nie drei gleiche hintereinander."
+   },
+   "futoshiki": {
+    "name": "Futoshiki",
+    "short": "Fülle Zahlen ein und beachte die Zeichen zwischen den Feldern."
    },
    "puentes": {
     "name": "Brücken",
