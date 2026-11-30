@@ -212,12 +212,19 @@ class Ctx:
 # Piezas comunes
 
 
+WEBS_NEGOCIOS_URL = 'https://brycelz-webs.pages.dev/'
+
+
 def nav_items(lang: str) -> list[tuple[str, str]]:
     """Los apartados del banner. De momento: Inicio y AllTheGames."""
     items = [(lp(lang, ''), T(lang, 'home')), (lp(lang, 'apps/allthegames/'), 'AllTheGames')]
     if PARTY_VISIBLE:
         items.append((lp(lang, PARTY), 'AllThePartyGames'))
-    return items + [(lp(lang, f"apps/{a['id']}/"), a['name']) for a in PLANNED]
+    items += [(lp(lang, f"apps/{a['id']}/"), a['name']) for a in PLANNED]
+    if lang == 'es':
+        # Escaparate de webs para negocios locales (solo en español; alojado aparte, en Cloudflare Pages)
+        items.append((WEBS_NEGOCIOS_URL, 'Webs para negocios'))
+    return items
 
 
 def wordmark(c: Ctx, lang: str) -> str:
@@ -264,7 +271,8 @@ def site_header(c: Ctx, section: str | None, lang: str, links: dict) -> str:
 
 def _nav_link(c: Ctx, path: str, label: str, section: str | None) -> str:
     current = ' aria-current="page"' if section == path else ''
-    return f'<a class="banner-tab" href="{c.to(path)}"{current}>{label}</a>'
+    href = path if path.startswith('https://') else c.to(path)
+    return f'<a class="banner-tab" href="{href}"{current}>{label}</a>'
 
 
 SOCIAL_ICONS = {
